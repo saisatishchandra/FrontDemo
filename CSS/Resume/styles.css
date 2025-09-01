@@ -1,0 +1,15 @@
+.header{
+    background-color: black;
+    color: white;
+}
+.tcenter{
+text-align: center;
+}
+.bg-gray{
+    background-color: grey;
+}
+
+pre{
+    font-family: inherit;
+    
+}
